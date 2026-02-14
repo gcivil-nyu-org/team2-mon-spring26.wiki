@@ -2,6 +2,8 @@
 
 <img width="731" height="1171" alt="High Level Context Analysis" src="https://github.com/user-attachments/assets/0feafca1-168b-4ed8-bdde-5e708924143c" />
 
+# Persona
+
 ## Persona 1: Sarah Chen - The User
 Sarah is a 24-year-old graduate student at NYU studying Public Health who lives in Greenwich Village. She is vegetarian with lactose intolerance, making restaurant selection challenging. Sarah wants to find restaurants that accommodate her dietary restrictions and have good DOH sanitation ratings. She frequently organizes group dining events with friends who have various dietary needs but struggles with coordinating everyone's preferences and getting consensus on restaurant choices. Sarah needs to search and filter restaurants by dietary accommodations, view sanitation grades, read reviews from others with similar restrictions, and save her favorite restaurants. She wants to create dining events, invite friends, participate in group chats, and vote on restaurant options. Sarah values the ability to submit detailed reviews with ratings and photos to share her experiences. She is highly comfortable with web apps and expects a seamless, user-friendly experience for discovering restaurants and coordinating group meals.
 
