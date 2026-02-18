@@ -1,6 +1,6 @@
 # High-Level Context Analysis
 
-<img width="731" height="1171" alt="High Level Context Analysis" src="https://github.com/user-attachments/assets/0feafca1-168b-4ed8-bdde-5e708924143c" />
+<img width="661" height="871" alt="High Level Context Analysis (1)" src="https://github.com/user-attachments/assets/ae01524a-7350-4a8e-a366-17859c88bbbf" />
 
 # Persona
 
