@@ -16,3 +16,43 @@ Jennifer is a 29-year-old HR manager at a tech startup in Manhattan responsible 
 
 ## Persona 4: Laxman Singh Rawat - The Platform Administrator
 Laxman is a 26-year-old software engineer who works as a platform administrator for Meal Swipe with a background in content moderation and community management. He is responsible for maintaining platform integrity and ensuring a positive experience for all users. Laxman needs to review flagged content, remove fake or inappropriate reviews, and moderate user-generated posts and comments. He must verify venue manager claims to ensure only legitimate restaurant owners manage profiles. David wants to resolve disputes between users and venue managers fairly while balancing free expression with content quality standards. He is frustrated by the high volume of content requiring review and difficulty distinguishing legitimate concerns from malicious reviews. David needs to suspend or ban problematic accounts, track moderation activities through logs and analytics, and communicate decisions clearly to affected users. He also ensures the system automatically syncs with Google Places and DOH/MH data sources to keep restaurant information and sanitation grades current. David has very high technical proficiency as an experienced developer and system administrator.
+
+# Epics
+
+## Centralized Dashboard Framework - Administrator
+Users can manage the platform through a unified interface.
+- As an Administrator, I want a secure, centralized entry point so that I can access all management modules (User Search, Moderation, Data Sync) in one place.
+- As an Administrator, I want to restrict access to the /admin route using "Admin-only" middleware to ensure security.
+- As an Administrator, I want a sidebar/header navigation with links to all sub-modules for efficient site management.
+- As an Administrator, I want to view a main dashboard grid with overview metrics like Total Users and Total Matches.
+
+## Review and Moderate Flagged Content - Administrator
+Users can report inappropriate content for administrative review.
+- As an Administrator, I want to review flagged content using a verification flag system so that inappropriate material is removed from public view while maintaining an audit trail.
+- As an Administrator, I want a moderation queue that shows the flagged item, the reason for the report, and the reporter.
+- As an Administrator, I want to be able to "Confirm" (Violating) or "Reject" (Safe) a report to control content visibility.
+- As an Administrator, I want the system to automatically notify the content author when their content is removed.
+- As an Administrator, I want the system to log my Admin ID, the action taken, and the timestamp for audit purposes.
+
+## Search User by Email and Username - Administrator
+Users can be looked up quickly for status updates.
+- As an Administrator, I want to search for specific users using their email or username in the dashboard so that I can quickly find accounts to update their status or review their activity.
+- As an Administrator, I want a search bar in the User Management view that triggers results after typing more than 3 characters.
+- As an Administrator, I want to see a list of results containing Username, Email, and Account Status (Active/Banned).
+- As an Administrator, I want a "Clear" button to quickly reset the search results and show all users.
+
+## Venue Manager Verification Workflow - Administrator
+Restaurant owners can submit proof of ownership for profile access.
+- As an Administrator, I want to verify and decide on Venue Manager applications through a structured approval system so that only authorized restaurant owners can manage their profiles.
+- As an Administrator, I want a dashboard view listing all "Pending" venue manager applications.
+- As an Administrator, I want to review uploaded proof of ownership (e.g., Business License) directly in the UI.
+- As an Administrator, I want the ability to Approve or Reject applications, providing a mandatory "Reason for Rejection" when denying.
+- As an Administrator, I want the system to automatically grant "Edit" permissions for a specific Venue ID upon my approval.
+
+## Restaurant Data Synchronization & Monitoring - Administrator
+The system ensures external data sources are synced and accurate.
+- As an Administrator, I want to monitor and control the ingestion of restaurant data from NYC Open Data and web-scraped sources so that I can ensure the platform’s information is accurate and current.
+- As an Administrator, I want a "Sync Now" button to manually trigger synchronization with the NYC DOHMH API.
+- As an Administrator, I want to see a "Data Health" widget with the last successful sync timestamp and source info.
+- As an Administrator, I want a "Diff View" to compare external data conflicts with existing database records before committing updates.
+- As an Administrator, I want to access an Error Log to troubleshoot specific failure reasons like "401 Unauthorized" or "Rate Limit Reached."
