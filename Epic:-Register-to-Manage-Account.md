@@ -7,3 +7,9 @@
 
 ## Manage Dietary and Sanitation Preferences
 <img width="887" height="991" alt="image" src="https://github.com/user-attachments/assets/2ee9e430-645d-4bc5-ad19-b2f9e77c68b9" />
+
+## Manage Communication Preferences
+<img width="1180" height="985" alt="image" src="https://github.com/user-attachments/assets/54cb4abf-f97c-4d60-9546-1abad1c1d6c0" />
+
+## Manage Profile Details and Photo
+<img width="785" height="987" alt="image" src="https://github.com/user-attachments/assets/fed69efd-49d8-4af7-8135-de8c11bef02b" />
