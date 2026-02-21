@@ -1,2 +1,2 @@
 ## Deployment Diagram
-<img alt="deployment_diagram" src="https://github.com/user-attachments/assets/60994eaa-39d7-44e2-8cf9-97ff002f7f23" />
+![deployment_diagram_for_meal_swipe](https://github.com/user-attachments/assets/e44feb4d-384c-4465-bb61-dda3b5d10fe2)
