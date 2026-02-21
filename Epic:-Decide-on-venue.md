@@ -1,4 +1,4 @@
-### [link to the epic](https://github.com/gcivil-nyu-org/team2-mon-spring26/issues/28)
+# [Decide on venue](https://github.com/gcivil-nyu-org/team2-mon-spring26/issues/28)
 
 ## Sequence Diagrams
 ### [Join and participate in groups](https://github.com/gcivil-nyu-org/team2-mon-spring26/issues/31)
