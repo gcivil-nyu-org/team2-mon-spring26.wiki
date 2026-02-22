@@ -25,7 +25,7 @@
 
 ### [Swipe & Vote for an Event](https://github.com/gcivil-nyu-org/team2-mon-spring26/issues/32)
 
-<img width="752" height="1592" alt="vote-for-an-event drawio" src="https://github.com/user-attachments/assets/0a967d7d-6f96-40e2-bfd2-c626433e417b" />
+<img width="752" height="1592" alt="vote-for-an-event drawio (1)" src="https://github.com/user-attachments/assets/fb62245f-a77c-49c5-b0ff-f63dc6f2a9f1" />
 
 
 ***
