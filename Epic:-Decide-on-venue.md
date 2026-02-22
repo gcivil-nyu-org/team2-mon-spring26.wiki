@@ -8,8 +8,9 @@
 
 
 * **Join a Group**
- 
-<img width="702" height="1091" alt="sequence-diagram-epic-decide-on-venue-Accept_Decline Invitation drawio" src="https://github.com/user-attachments/assets/bfab007d-c206-4f74-9b27-44c7dad22eed" />
+
+<img width="702" height="1091" alt="accept-decline-invitation" src="https://github.com/user-attachments/assets/0019d0e9-8f7f-40c3-b0ec-274fd73ac87c" />
+
 
 * **View Group Events and Members**
 
@@ -24,7 +25,10 @@
 
 ### [Swipe & Vote for an Event](https://github.com/gcivil-nyu-org/team2-mon-spring26/issues/32)
 
+<img width="752" height="1592" alt="vote-for-an-event drawio" src="https://github.com/user-attachments/assets/0a967d7d-6f96-40e2-bfd2-c626433e417b" />
+
 
 ***
 
 ### [View Match Results](https://github.com/gcivil-nyu-org/team2-mon-spring26/issues/34)
+<img width="681" height="451" alt="view-match-result drawio" src="https://github.com/user-attachments/assets/f6131a08-eb09-4b24-b2f9-cced8dcdf508" />
