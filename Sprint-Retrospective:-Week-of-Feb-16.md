@@ -1,5 +1,6 @@
 ## What Went Well
-- Strong Communication and Collaboration, High Productivity 
+- Strong Communication and Collaboration
+- High Productivity for all members 
 - Good Ownership and Accountability
 
 ## Pain Points and Blockers
