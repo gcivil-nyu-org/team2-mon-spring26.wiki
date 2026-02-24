@@ -1,14 +1,19 @@
 ## What Went Well
-- Strong Communication and Collaboration
-- High Productivity for all members 
-- Good Ownership and Accountability
+### Strong Communication and Collaboration
+Members regularly shared progress and next steps, which helped maintain visibility on sprint goals.
+### High Productivity for all members 
+Despite having several overlapping assignments, tasks were divided clearly and completed on time.
 
 ## Pain Points and Blockers
-- Time Pressure from the Short Week 
-- Occasional Attendance and Communication Gaps
-- Workload and Other Commitments (Personal Assignment)
+### Time Pressure from the Short Week 
+The shorter week led to diagram coordination and some deliverables being pushed closer to deadlines.
+### Occasional Attendance and Communication Gaps
+When meetings were missed without advance notice, decision-making slowed and task alignment required follow-up outside the meeting.
+### Workload and Other Commitments (Personal Assignment)
+Personal assignments overlapped with sprint tasks, limiting time for diagram reviews and adding stress in some cases.
 
 ## TODO (Action Items)
-- Standardize Absence Communication
-- Improve Direct Communication Channels (phone numbers)
-- Strengthen Consistency
+### Standardize Absence Communication
+If unable to attend a meeting, notify the team in advance, post a written update in Slack, and confirm task coverage for the day.
+### Improve Direct Communication Channels
+Exchange phone numbers or set up a WhatsApp group for time-sensitive updates (e.g., last-minute scheduling conflicts).
