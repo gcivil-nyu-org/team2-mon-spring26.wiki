@@ -1,5 +1,5 @@
 ## What Went Well
-- **Sprint Goal Largely Achieved**: The team successfully deployed to production before the end of the sprint and completed nearly all planned issues. Frontend and backend integration was completed effectively, and major milestones were met.
+- **Sprint Goal Largely Achieved**: The team successfully deployed to production before the end of the sprint and completed nearly all planned issues. We completed the frontend and backend integration and met major milestones.
 - **Strong Frontend–Backend Collaboration**: The team was able to sync both sides of the stack and resolve all critical bugs before the deadline, despite parallel development.
 - **Good Process Following**: Setup work was completed, all members familiarized themselves with the github workflow, PRs were consistently created with the correct format and reviewed thoroughly. 
 
