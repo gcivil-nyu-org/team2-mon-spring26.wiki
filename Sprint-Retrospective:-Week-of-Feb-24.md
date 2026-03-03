@@ -5,6 +5,7 @@
 
 ## Pain Points and Blockers
 - **Coordination and Meeting Inconsistencies**: Meeting attendance and scheduling were inconsistent, leading to missed updates, last-minute pushes, and reduced alignment toward the end of the sprint.
+- **Slightly Overambitious Sprint Goals**: The sprint backlog included action items that may have exceeded the team's practical capacity, especially given that it was the first programming sprint.
 - **PR Review Delays and Git Workflow Issues**: Long waiting times for pull request approvals and occasional GitHub cloning/PR process issues created bottlenecks.
 - **Uneven Workload Distribution**: While work was completed, some members took on disproportionately more tasks than others. 
 - **Sprint Tracking Gaps**: The sprint tracker was not consistently updated, which reduced visibility into daily progress.
