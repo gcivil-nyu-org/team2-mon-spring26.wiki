@@ -10,4 +10,3 @@
 * Push harder next sprint to complete more tasks and make up for the slower pace.
 * Improve test case quality so work can move to production faster.
 * Introduce mandatory short check-ins (10–15 mins) around regular meeting times to maintain communication flow.
-* Focus on test scripts moving forward for reducing the time and effort required for PR.
