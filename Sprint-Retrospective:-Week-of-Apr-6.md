@@ -5,7 +5,7 @@
 
 ### **What Didn't Go Well:**
 
-- Several team members didn't communicate their availability in advance, causing delays and last-minute rushes.
+- A few team members didn't communicate their availability in advance, causing delays and last-minute rushes.
 - Some members had limited participation due to outside commitments and missed Slack messages.
 
 ### **Action Items for Next Sprint:**
