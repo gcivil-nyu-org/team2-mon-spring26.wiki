@@ -1,6 +1,6 @@
 **What Went Well:**
 
-- Productive sprint with a large number of user stories completed, collaborative bug fixes, and early deployment for the testing party.
+- Productive sprint with completed user stories as planned, collaborative bug fixes, and early deployment for the testing party.
 - Code review turnaround improved noticeably this sprint, helping unblock each other faster.
 - Those who were active showed strong teamwork, picking up slack and preparing thoroughly for the testing party while maintaining app stability.
 
@@ -8,7 +8,6 @@
 
 - Participation was uneven across the team. Not everyone was consistently present or responsive, which put extra load on the members who were active and reduced overall morale.
 - Async communication remained a challenge. Standup updates and Slack replies were frequently delayed on multiple sides, making it hard to track who was working on what or who needed help.
-- Priorities shifted mid-sprint without the whole team being looped in at the same time, and some members had limited availability due to travel or personal commitments without flagging it early.
 
 **Action Items for Next Sprint:**
 
