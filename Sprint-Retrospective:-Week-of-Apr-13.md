@@ -13,6 +13,5 @@
 
 1. Agree on a fixed daily time for written standups on Slack so everyone stays in sync even if they can't make the live scrum.
 2. Communicate availability proactively. Flag limited availability or schedule conflicts early so the team can plan around it.
-3. Announce priority changes in the group channel instead of through 1-on-1 messages so nobody is out of the loop.
-4. Lock scope for the final stretch. Focus on closing existing work together rather than picking up new tasks individually.
-5. Assign tasks based on sprint needs, not just personal schedules, so workload is distributed more evenly.
+3. Lock scope for the final stretch. Focus on closing existing work together rather than picking up new tasks individually.
+4. Assign tasks based on sprint needs, not just personal schedules, so workload is distributed more evenly.
