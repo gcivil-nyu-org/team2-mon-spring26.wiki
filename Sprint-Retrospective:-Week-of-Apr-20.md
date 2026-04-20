@@ -2,11 +2,12 @@
 
 - Productive sprint with completed user stories as planned, impactful improvements, and early deployment
 - Code iteration and pull request management improved noticeably this sprint, allowing for an early finish of sprint items 
-- Strong contributions across all members, every member did their part and communicated via slack effectively, especially when it came to the testing party
+- Strong contributions from all members, everybody did their part and communicated via slack effectively, especially when it came to the testing party
 
 **What Didn't Go Well:**
 
-- Async communication remained a challenge. There were fewer meetings than normal, and not all members attended all meetings.
+- Async communication remained a challenge. Response times could be improved. 
+- There were fewer meetings than normal, and not all members attended all meetings.
 
 **Action Items for Next Sprint:**
 
