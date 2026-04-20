@@ -8,8 +8,10 @@
 
 - Async communication remained a challenge. Response times could be improved. 
 - There were fewer meetings than normal, and not all members attended all meetings.
+- Slight issues with quality assurance, some pull requests introduced lag 
 
 **Action Items for Next Sprint:**
 
 - Communicate availability proactively. Flag limited availability or schedule conflicts early so the team can plan around it.
-- Lock scope for the final stretch. Focus on closing existing work together rather than picking up new tasks individually.
+- Lock scope for the final stretch. Focus on closing existing work together rather than picking up new tasks individually
+- Be more diligent when it comes to testing new features  
